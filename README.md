@@ -1,4 +1,4 @@
-# Allo Recurring Task Tracker
+# Recurring Task Tracker
 
 A Google Sheets + Apps Script system that tracks recurring operational tasks (daily, 7-, 15-, 30-day),
 lets employees record completion from **one cell**, emails the manager the **same day** when work is
